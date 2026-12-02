@@ -29,26 +29,7 @@
     ]
   },
   "today_pacific": {
-    "players": 3,
-    "top": [
-      {
-        "rank": 1,
-        "name": "Kevin",
-        "total": 21,
-        "kept": 51
-      },
-      {
-        "rank": 2,
-        "name": "Jaime",
-        "total": 20,
-        "kept": 56
-      },
-      {
-        "rank": 3,
-        "name": "Ali",
-        "total": 18,
-        "kept": 47
-      }
-    ]
+    "players": 0,
+    "top": []
   }
 }
