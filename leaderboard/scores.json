@@ -47,26 +47,7 @@
     ]
   },
   "today_pacific": {
-    "players": 3,
-    "top": [
-      {
-        "rank": 1,
-        "name": "daniel",
-        "total": 27,
-        "kept": 61
-      },
-      {
-        "rank": 2,
-        "name": "Pilot 993",
-        "total": 23,
-        "kept": 59
-      },
-      {
-        "rank": 3,
-        "name": "Rah",
-        "total": 20,
-        "kept": 69
-      }
-    ]
+    "players": 0,
+    "top": []
   }
 }
