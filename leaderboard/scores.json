@@ -65,14 +65,7 @@
     ]
   },
   "today_pacific": {
-    "players": 1,
-    "top": [
-      {
-        "rank": 1,
-        "name": "Pilot 811",
-        "total": 20,
-        "kept": 57
-      }
-    ]
+    "players": 0,
+    "top": []
   }
 }
