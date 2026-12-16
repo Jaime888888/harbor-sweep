@@ -1,6 +1,6 @@
 {
   "all_time": {
-    "players": 12,
+    "players": 13,
     "top": [
       {
         "rank": 1,
@@ -34,33 +34,33 @@
       },
       {
         "rank": 6,
+        "name": "Bill 3",
+        "total": 22,
+        "kept": 67
+      },
+      {
+        "rank": 7,
         "name": "Kevin",
         "total": 21,
         "kept": 51
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "Rah",
         "total": 20,
         "kept": 69
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "Pilot 811",
         "total": 20,
         "kept": 57
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "Jaime",
         "total": 20,
         "kept": 56
-      },
-      {
-        "rank": 10,
-        "name": "Mark",
-        "total": 20,
-        "kept": 54
       }
     ]
   },
