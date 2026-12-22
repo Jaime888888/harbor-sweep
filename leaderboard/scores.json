@@ -1,66 +1,66 @@
 {
   "all_time": {
-    "players": 13,
+    "players": 14,
     "top": [
       {
         "rank": 1,
+        "name": "Kristen",
+        "total": 38,
+        "kept": 83
+      },
+      {
+        "rank": 2,
         "name": "Bradin",
         "total": 34,
         "kept": 72
       },
       {
-        "rank": 2,
+        "rank": 3,
         "name": "Michael",
         "total": 30,
         "kept": 70
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "Michelle Arens",
         "total": 28,
         "kept": 64
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "daniel",
         "total": 27,
         "kept": 61
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "Pilot 993",
         "total": 23,
         "kept": 59
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "Bill 3",
         "total": 22,
         "kept": 67
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "Kevin",
         "total": 21,
         "kept": 51
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "Rah",
         "total": 20,
         "kept": 69
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "Pilot 811",
         "total": 20,
         "kept": 57
-      },
-      {
-        "rank": 10,
-        "name": "Jaime",
-        "total": 20,
-        "kept": 56
       }
     ]
   },
