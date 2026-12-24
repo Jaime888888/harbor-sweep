@@ -65,14 +65,7 @@
     ]
   },
   "today_pacific": {
-    "players": 1,
-    "top": [
-      {
-        "rank": 1,
-        "name": "Test",
-        "total": 36,
-        "kept": 75
-      }
-    ]
+    "players": 0,
+    "top": []
   }
 }
